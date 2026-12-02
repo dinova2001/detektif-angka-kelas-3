@@ -1,0 +1,6 @@
+{
+  "name": "Misi Detektif Matematika",
+  "description": "Media Pembelajaran Interaktif Matematika Kelas 3 SD (Fase B): Baca Ceritanya, Temukan Petunjuknya, Pecahkan Masalahnya! Disusun oleh Syahrul Dinova, S.Pd. (SDN GUNTING II).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
